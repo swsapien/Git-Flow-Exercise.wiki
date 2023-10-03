@@ -53,6 +53,8 @@ git checkout develop
 git pull origin develop
 git branch -a
 git flow init 
+git add .
+git commit -m "first commit feature"
 git flow feature start "name"
 git flow feature finish "name"
 git flow feature publish "name"
