@@ -1,6 +1,6 @@
 ## Pasos a seguir
 1. Hacer un Fork al repositorio personal de cada uno.
-2. Tomar un issue del proyecto. https://github.com/users/devconker22/projects/2
+2. Tomar un issue del proyecto. https://github.com/orgs/swsapien/projects/2
 3. Descargar localmente el proyecto de cada repositorio personal.
 4. Iniciar el gitflow.
 5. Iniciar un Feature con el nombre del issue tomado. Ejemplo GF-01.
