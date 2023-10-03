@@ -1,5 +1,5 @@
 ## Pasos a seguir
-1. Hacer un Fork al repositorio personal de cada uno.
+1. Entrar al repositorio.
 2. Tomar un issue del proyecto. https://github.com/orgs/swsapien/projects/2
 3. Descargar localmente el proyecto de cada repositorio personal.
 4. Iniciar el gitflow.
