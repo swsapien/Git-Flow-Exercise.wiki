@@ -23,6 +23,28 @@ Este repo está destinado a enseñar los comandos básicos de git-flow.
 
 
 ## Git
+### Configurar llave SSH de la cuenta de GitHub.
+#### Windows
+
+Instalar ssh-agent
+`Get-Service ssh-agent | Set-Service -StartupType Automatic -PassThru | Start-Service`
+
+Verifica que esté ejecutando.
+`start-ssh-agent.cmd`
+
+Generar ssh-key
+`ssh-keygen -t ed25519 -C "your_email@example.com"`
+
+Agregar clave a ssh-agent
+`ssh-add` 
+`ssh-add ~/.ssh/id_ed25519`
+
+Abrir el archivo .pub y agregarlo a la cuenta de github.
+settings -> SSH keys -> New SSH key
+
+`ssh-ed25519 AAAAC3Nz............................ your_email@example.com`
+
+
 Comandos git para copiar y sincronizar un repo remoto hacia local.
 Se requiere instalar [gitflow](https://github.com/nvie/gitflow).
 ```bash
