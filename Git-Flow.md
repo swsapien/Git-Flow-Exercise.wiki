@@ -48,7 +48,7 @@ settings -> SSH keys -> New SSH key
 Comandos git para copiar y sincronizar un repo remoto hacia local.
 Se requiere instalar [gitflow](https://github.com/nvie/gitflow).
 ```bash
-git clone https://github.com/devconker22/Git-Flow-Exercise.git
+git clone https://github.com/swsapien/Git-Flow-Exercise.git
 git checkout develop
 git pull origin develop
 git branch -a
