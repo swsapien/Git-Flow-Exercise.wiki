@@ -53,8 +53,36 @@ settings -> SSH keys -> New SSH key
 
 #### Mac
 
+Generar ssh-key
+`ssh-keygen -t ed25519 -C "your_email@example.com"`
 
-Comandos git para copiar y sincronizar un repo remoto hacía local.
+Verificar que esté ejecutando el ssh-agent
+`eval "$(ssh-agent -s)"`
+
+Crear archivo de configuración.
+`touch ~/.ssh/config`
+
+Abrir el archivo config
+`open ~/.ssh/config`
+
+Agregar el siguiente contenido al archivo
+```bash
+Host github.com
+  HostName github.com
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_ed25519
+```
+
+Agregar clave ssh al ssh-agent
+`ssh-add --apple-use-keychain ~/.ssh/id_ed25519`
+
+Abrir el archivo .pub y agregarlo a la cuenta de github.
+settings -> SSH keys -> New SSH key
+
+`ssh-ed25519 AAAAC3Nz............................ your_email@example.com`
+
+## Git-Flow
 Se requiere instalar [gitflow](https://github.com/nvie/gitflow).
 ```bash
 git clone repositorio
