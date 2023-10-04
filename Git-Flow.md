@@ -1,19 +1,3 @@
-## Git-Flow
-
-![gitflow](https://alb3rtoalonsocom.files.wordpress.com/2020/08/devops_0.jpg)
-### Lineamientos
-* Las subidas a producción siempre se realizan desde Master.
-* Master siempre debe ser estable y encontrarse listo para desplegarse.
-* El trabajo siempre se realiza sobre Develop. Poniendo el foco en que el producto sea liberable y disponible.
-* La rama de Release viene a ser utilizada para estabilizar el desarrollo.
-* Cuando desarrollamos una característica, esta se realiza sobre una rama Feature.
-* Los miembros del equipo pueden trabajar conjuntamente sobre esa rama Feature.
-* Las ramas Feature siempre hacen merge con Develop.
-* Las ramas Feature siempre se eliminan después del merge con Develop.
-* Las ramas HotFix siempre se eliminan después del merge con master y Develop.
-* Existe una rama llamada Hotfix para resolver problemas críticos de producción. Además, esta nueva rama será fusionada con Master y Dev tan pronto se solucione dicho inconveniente.
-
-
 ## Git
 GIT es un sistema de control de versiones distribuido ampliamente utilizado que permite a los desarrolladores rastrear cambios en el código fuente de un proyecto a lo largo del tiempo. Facilita la colaboración entre equipos de desarrollo, el seguimiento de revisiones y la gestión de ramas de desarrollo, lo que hace que sea más fácil trabajar en proyectos de software de manera eficiente y coordinada.
 
@@ -83,7 +67,22 @@ settings -> SSH keys -> New SSH key
 `ssh-ed25519 AAAAC3Nz............................ your_email@example.com`
 
 ## Git-Flow
-Los siguientes comandos son usados para llevar el flujo de git-flow.
+
+![gitflow](https://alb3rtoalonsocom.files.wordpress.com/2020/08/devops_0.jpg)
+### Lineamientos
+* Las subidas a producción siempre se realizan desde Master.
+* Master siempre debe ser estable y encontrarse listo para desplegarse.
+* El trabajo siempre se realiza sobre Develop. Poniendo el foco en que el producto sea liberable y disponible.
+* La rama de Release viene a ser utilizada para estabilizar el desarrollo.
+* Cuando desarrollamos una característica, esta se realiza sobre una rama Feature.
+* Los miembros del equipo pueden trabajar conjuntamente sobre esa rama Feature.
+* Las ramas Feature siempre hacen merge con Develop.
+* Las ramas Feature siempre se eliminan después del merge con Develop.
+* Las ramas HotFix siempre se eliminan después del merge con master y Develop.
+* Existe una rama llamada Hotfix para resolver problemas críticos de producción. Además, esta nueva rama será fusionada con Master y Dev tan pronto se solucione dicho inconveniente.
+
+### Comandos Git-Flow
+
 
 Se requiere instalar [gitflow](https://github.com/nvie/gitflow).
 ```bash
