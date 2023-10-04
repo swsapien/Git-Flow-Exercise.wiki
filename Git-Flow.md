@@ -4,25 +4,33 @@ Este repo está destinado a enseñar los comandos básicos de git-flow.
 ![gitflow](https://alb3rtoalonsocom.files.wordpress.com/2020/08/devops_0.jpg)
 ### Lineamientos
 * Las subidas a producción siempre se realizan desde Master.
-
 * Master siempre debe ser estable y encontrarse listo para desplegarse.
-
-* El trabajo siempre se realiza sobre Dev. Poniendo el foco en que el producto sea liberable y disponible.
-
+* El trabajo siempre se realiza sobre Develop. Poniendo el foco en que el producto sea liberable y disponible.
 * La rama de Release viene a ser utilizada para estabilizar el desarrollo.
-
 * Cuando desarrollamos una característica, esta se realiza sobre una rama Feature.
-
 * Los miembros del equipo pueden trabajar conjuntamente sobre esa rama Feature.
-
-* Las ramas Feature siempre hacen merge con Dev.
-
-* Las ramas Feature siempre se eliminan después del merge con Dev.
-
+* Las ramas Feature siempre hacen merge con Develop.
+* Las ramas Feature siempre se eliminan después del merge con Develop.
+* Las ramas HotFix siempre se eliminan después del merge con master y Develop.
 * Existe una rama llamada Hotfix para resolver problemas críticos de producción. Además, esta nueva rama será fusionada con Master y Dev tan pronto se solucione dicho inconveniente.
 
 
 ## Git
+GIT es un sistema de control de versiones distribuido ampliamente utilizado que permite a los desarrolladores rastrear cambios en el código fuente de un proyecto a lo largo del tiempo. Facilita la colaboración entre equipos de desarrollo, el seguimiento de revisiones y la gestión de ramas de desarrollo, lo que hace que sea más fácil trabajar en proyectos de software de manera eficiente y coordinada.
+
+### Comandos básicos de Git.
+
+`git init`: Inicia un nuevo repositorio Git en un directorio.
+`git clone [URL]`: Clona un repositorio Git existente desde una URL remota a tu sistema local.
+`git add [archivo]`: Agrega un archivo al área de preparación (staging area) para ser incluido en el próximo commit.
+`git commit -m "[mensaje]"`: Crea un nuevo commit con los cambios en el área de preparación y agrega un mensaje descriptivo.
+`git status`: Muestra el estado actual de tu repositorio, incluyendo archivos modificados, agregados y sin seguimiento.
+`git log`: Muestra un registro de los commits en la rama actual, incluyendo información sobre el autor y la fecha.
+`git branch`: Muestra una lista de ramas en el repositorio y resalta la rama actual.
+`git checkout [nombre-rama]`: Cambia a una rama diferente en tu repositorio.
+`git pull`: Obtiene los cambios más recientes desde una rama remota y los fusiona con tu rama actual.
+`git push`: Envía los commits locales a una rama remota.
+
 ### Configurar llave SSH de la cuenta de GitHub.
 #### Windows
 
@@ -45,16 +53,11 @@ settings -> SSH keys -> New SSH key
 `ssh-ed25519 AAAAC3Nz............................ your_email@example.com`
 
 
-Comandos git para copiar y sincronizar un repo remoto hacia local.
+Comandos git para copiar y sincronizar un repo remoto hacía local.
 Se requiere instalar [gitflow](https://github.com/nvie/gitflow).
 ```bash
 git clone https://github.com/swsapien/Git-Flow-Exercise.git
-git checkout develop
-git pull origin develop
-git branch -a
 git flow init 
-git add .
-git commit -m "first commit feature"
 git flow feature start "name"
 git flow feature finish "name"
 git flow feature publish "name"
