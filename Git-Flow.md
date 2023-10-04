@@ -20,16 +20,16 @@ GIT es un sistema de control de versiones distribuido ampliamente utilizado que 
 
 ### Comandos básicos de Git.
 
-`git init`: Inicia un nuevo repositorio Git en un directorio.
-`git clone [URL]`: Clona un repositorio Git existente desde una URL remota a tu sistema local.
-`git add [archivo]`: Agrega un archivo al área de preparación (staging area) para ser incluido en el próximo commit.
-`git commit -m "[mensaje]"`: Crea un nuevo commit con los cambios en el área de preparación y agrega un mensaje descriptivo.
-`git status`: Muestra el estado actual de tu repositorio, incluyendo archivos modificados, agregados y sin seguimiento.
-`git log`: Muestra un registro de los commits en la rama actual, incluyendo información sobre el autor y la fecha.
-`git branch`: Muestra una lista de ramas en el repositorio y resalta la rama actual.
-`git checkout [nombre-rama]`: Cambia a una rama diferente en tu repositorio.
-`git pull`: Obtiene los cambios más recientes desde una rama remota y los fusiona con tu rama actual.
-`git push`: Envía los commits locales a una rama remota.
+* `git init`: Inicia un nuevo repositorio Git en un directorio.
+* `git clone [URL]`: Clona un repositorio Git existente desde una URL remota a tu sistema local.
+* `git add [archivo]`: Agrega un archivo al área de preparación (staging area) para ser incluido en el próximo commit.
+* `git commit -m "[mensaje]"`: Crea un nuevo commit con los cambios en el área de preparación y agrega un mensaje descriptivo.
+* `git status`: Muestra el estado actual de tu repositorio, incluyendo archivos modificados, agregados y sin seguimiento.
+* `git log`: Muestra un registro de los commits en la rama actual, incluyendo información sobre el autor y la fecha.
+* `git branch`: Muestra una lista de ramas en el repositorio y resalta la rama actual.
+* `git checkout [nombre-rama]`: Cambia a una rama diferente en tu repositorio.
+* `git pull`: Obtiene los cambios más recientes desde una rama remota y los fusiona con tu rama actual.
+* `git push`: Envía los commits locales a una rama remota.
 
 ### Configurar llave SSH de la cuenta de GitHub.
 #### Windows
