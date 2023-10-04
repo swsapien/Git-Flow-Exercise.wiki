@@ -1,4 +1,3 @@
-Este repo está destinado a enseñar los comandos básicos de git-flow.
 ## Git-Flow
 
 ![gitflow](https://alb3rtoalonsocom.files.wordpress.com/2020/08/devops_0.jpg)
