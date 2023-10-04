@@ -37,7 +37,8 @@ git clone git@github.com:swsapien/Git-Flow-Exercise.git
 git flow init
 git branch
 git flow feature start "GF-01"
-git status
+git add .
+git commit -m "Mensaje commit"
 git flow feature publish "GF-01"
 git flow feature finish "GF-01"
 ```
