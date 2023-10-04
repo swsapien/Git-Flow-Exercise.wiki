@@ -83,6 +83,8 @@ settings -> SSH keys -> New SSH key
 `ssh-ed25519 AAAAC3Nz............................ your_email@example.com`
 
 ## Git-Flow
+Los siguientes comandos son usados para llevar el flujo de git-flow.
+
 Se requiere instalar [gitflow](https://github.com/nvie/gitflow).
 ```bash
 git clone repositorio
