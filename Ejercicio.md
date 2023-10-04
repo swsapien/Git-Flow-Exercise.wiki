@@ -1,6 +1,6 @@
 ## Descripción de los algoritmos.
 
-**Bubble Sort (Ordenamiento de burbuja)**: Este es un algoritmo simple que recorre la lista repetidamente y compara elementos adyacentes, intercambiándolos si están en el orden incorrecto. Aunque es fácil de entender, no es eficiente en términos de tiempo y generalmente no se utiliza en aplicaciones prácticas para conjuntos de datos grandes.
+**Bubble Sort (Ordenamiento de burbuja)**: Este es un algoritmo simple que recorre la lista repetidamente y compara elementos adyacentes, intercambiandolos si están en el orden incorrecto. Aunque es fácil de entender, no es eficiente en términos de tiempo y generalmente no se utiliza en aplicaciones prácticas para conjuntos de datos grandes.
 
 **Insertion Sort (Ordenamiento por inserción)**: Este algoritmo construye la lista ordenada uno a uno, moviendo elementos no ordenados hacia la posición correcta en la lista ordenada. Es eficiente para conjuntos de datos pequeños.
 
@@ -30,3 +30,14 @@
 11. Aceptar PR.
 12. Hacer rama Release cuando hayan sido terminado todos los features.
 13. Hacer Marge a master.
+
+## Comandos.
+```batch
+git clone git@github.com:swsapien/Git-Flow-Exercise.git
+git flow init
+git branch
+git flow feature start "GF-01"
+git status
+git flow feature publish "GF-01"
+git flow feature finish "GF-01"
+```
