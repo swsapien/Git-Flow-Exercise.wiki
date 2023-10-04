@@ -1,19 +1,3 @@
-## Pasos a seguir
-1. Entrar al repositorio.
-2. Tomar un issue del proyecto. https://github.com/orgs/swsapien/projects/2
-3. Descargar localmente el proyecto de cada repositorio personal.
-4. Iniciar el gitflow.
-5. Iniciar un Feature con el nombre del issue tomado. Ejemplo GF-01.
-6. Codificar el algoritmo tomado.
-7. Subir los cambios al repositorio personal.
-8. Enviar PR.
-9. Hacer las modificaciones necesarias.
-10. Volver a enviar PR.
-11. Aceptar PR.
-12. Hacer rama Release cuando hayan sido terminado todos los features.
-13. Hacer Marge a master.
-
-
 ## Descripción de los algoritmos.
 
 **Bubble Sort (Ordenamiento de burbuja)**: Este es un algoritmo simple que recorre la lista repetidamente y compara elementos adyacentes, intercambiándolos si están en el orden incorrecto. Aunque es fácil de entender, no es eficiente en términos de tiempo y generalmente no se utiliza en aplicaciones prácticas para conjuntos de datos grandes.
@@ -32,3 +16,17 @@
 
 **Radix Sort (Ordenamiento por raíz)**: Radix Sort es útil para ordenar números enteros o cadenas alfabéticas. Se basa en la idea de ordenar los elementos por sus dígitos o caracteres más significativos y luego combinarlos. Es eficiente para conjuntos de datos grandes y tiene una complejidad de tiempo lineal.
 
+## Pasos a seguir
+1. Entrar al repositorio.
+2. Tomar un issue del proyecto. https://github.com/orgs/swsapien/projects/2
+3. Descargar localmente el proyecto de cada repositorio personal.
+4. Iniciar el gitflow.
+5. Iniciar un Feature con el nombre del issue tomado. Ejemplo GF-01.
+6. Codificar el algoritmo tomado.
+7. Subir los cambios al repositorio personal.
+8. Enviar PR.
+9. Hacer las modificaciones necesarias.
+10. Volver a enviar PR.
+11. Aceptar PR.
+12. Hacer rama Release cuando hayan sido terminado todos los features.
+13. Hacer Marge a master.
