@@ -51,11 +51,13 @@ settings -> SSH keys -> New SSH key
 
 `ssh-ed25519 AAAAC3Nz............................ your_email@example.com`
 
+#### Mac
+
 
 Comandos git para copiar y sincronizar un repo remoto hacía local.
 Se requiere instalar [gitflow](https://github.com/nvie/gitflow).
 ```bash
-git clone https://github.com/swsapien/Git-Flow-Exercise.git
+git clone repositorio
 git flow init 
 git flow feature start "name"
 git flow feature finish "name"
